@@ -1,0 +1,16 @@
+#!/bin/sh
+# IncredibleLego
+# ./newday *day*
+
+mkdir Day$1
+cd Day$1
+
+curl "https://adventofcode.com/2026/day/$1/input" \
+	--compressed \
+	-H "Cookie: session=$(cat ../../.aoc_cookie)" \
+	> "input.txt"
+
+touch day$1.go
+echo "package main" > day$1.go
+touch testfile
+go mod init day$1
