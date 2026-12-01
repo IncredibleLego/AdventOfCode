@@ -6,6 +6,10 @@ This repository contains all my solutions to the [Advent Of Code](https://advent
 
 ## Solved exercises
 
+### **2026**
+
+* Day 1  : ⭐⭐
+
 ### **2025**
 
 * Day 1  : ⭐⭐
@@ -46,4 +50,4 @@ This repository contains all my solutions to the [Advent Of Code](https://advent
 
 
 
-*Francesco Corrado 2025*
+*Francesco Corrado 2026*
