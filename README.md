@@ -9,6 +9,7 @@ This repository contains all my solutions to the [Advent Of Code](https://advent
 ### **2026**
 
 * Day 1  : ⭐⭐
+* Day 2  : ⭐⭐
 
 ### **2025**
 
